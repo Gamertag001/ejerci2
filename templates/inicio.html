@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcular Nota Final</title>
+</head>
+<style>
+	body {
+		background-color: rgb(48, 48, 48);
+	}
+
+	h1{
+		color: rgb(60, 255, 0);
+	}
+
+	h2{
+		color: rgb(60, 255, 0);
+	}
+
+	label{
+		color: rgb(136, 255, 0);
+	}
+
+	marquee{
+		color: rgb(136, 255, 0);
+	}
+
+</style>
+<body>
+
+	<marquee>sistema de evluacion integral q10</marquee>
+
+	<h1>calculo de notas</h1>
+    <h2>modulo de poo II</h2>
+    <form action="/resultados" method="POST">
+        <label for="examen1">nota examen 1 (30%):</label>
+        <input type="number" step="any" name="examen1" required><br><br>
+
+        <label for="examen2">nota examen 2 (30%):</label>
+        <input type="number" step="any" name="examen2" required><br><br>
+
+        <label for="examen3">nota examen final (40%):</label>
+        <input type="number" step="any" name="examen3" required><br><br>
+
+        <button type="submit">Calcular Resultado</button>
+    </form>
+
+    </form>
+</body>
+</html>
